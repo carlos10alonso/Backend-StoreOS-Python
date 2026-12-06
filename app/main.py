@@ -9,7 +9,7 @@ app = FastAPI(
     title="StoreOS API",
     description="Backend en Python (FastAPI) para el sistema de inventario",
     version="1.0.0",
-    docs_url=None,   # Apagamos el docs por defecto (el que busca en internet)
+    docs_url=None,   
     redoc_url=None
 )
 
