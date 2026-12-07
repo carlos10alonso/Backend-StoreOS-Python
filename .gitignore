@@ -1,0 +1,18 @@
+# Entorno virtual
+venv/
+env/
+
+# Archivos de configuracion secretos
+.env
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Base de datos
+*.sql
+
+#Archivos del sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+fastapi==0.115.0
+uvicorn==0.32.0
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.13
+pydantic
+python-dotenv==1.0.1
+PyJWT==2.9.0
